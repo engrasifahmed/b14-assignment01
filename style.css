@@ -475,3 +475,23 @@ body {
   font-size: 13px;
   color: #64748b;
 }
+
+@media (max-width: 860px) {
+  .nav-menu {
+    display: none; 
+  }
+  
+  .speakers-grid,
+  .pricing-grid,
+  .schedule-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+  }
+  
+  .pricing-card-featured {
+    transform: none;
+  }
+}
